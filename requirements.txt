@@ -1,0 +1,5 @@
+streamlit==1.52.2
+polars==1.41.0
+pyarrow==22.0.0
+pandas==2.2.3
+huggingface-hub==1.29.0

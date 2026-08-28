@@ -1,0 +1,49 @@
+# Patient data, derived results, and downloaded annotation resources
+data/
+outputs/
+work/
+resources/
+tools/
+
+# Genomic and clinical file types (defense in depth)
+*.vcf
+*.vcf.gz
+*.vcf.bgz
+*.tbi
+*.csi
+*.bcf
+*.bam
+*.bai
+*.cram
+*.crai
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.parquet
+*.doc
+*.docx
+*.pdf
+*.fa
+*.fasta
+*.fna
+*.gtf
+*.gff
+*.gff3
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Python and operating-system artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+~$*
